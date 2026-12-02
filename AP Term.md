@@ -37,9 +37,32 @@ a = 10, d = 10, n = 101
 - **Expected Time Complexity:** O(1)
 - **Expected Auxiliary Space Complexity:** O(1)
 
-### Accepted Solutions (1)
+### Accepted Solutions (2)
 
 #### Solution 1 (Java)
+
+- **Submitted:** 2026-12-02 15:37:22
+- **Status:** Correct
+- **Marks:** 0
+
+```java
+import java.util.Scanner;
+
+class GFG {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int d = sc.nextInt();
+        int n = sc.nextInt();
+
+        // code here
+        int nth_term=a+(n-1)*d;
+        System.out.println(nth_term);
+    }
+}
+```
+
+#### Solution 2 (Java)
 
 - **Submitted:** 2026-11-29 14:07:51
 - **Status:** Correct
@@ -62,4 +85,4 @@ class GFG {
 }
 ```
 
-*Generated on: 11/29/2026, 2:08:00 PM*
+*Generated on: 12/2/2026, 3:37:54 PM*
